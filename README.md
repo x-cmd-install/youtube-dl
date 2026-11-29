@@ -14,11 +14,11 @@ x install youtube-dl
 
 ## Code insight
 
-Total: **146,334** lines of code across **929** files in the top 5 languages.
+Total: **146,350** lines of code across **929** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 145,497 | 5,202 | 18,184 | 904 |
+| Python | 145,513 | 5,202 | 18,187 | 904 |
 | Makefile | 252 | 10 | 56 | 2 |
 | ActionScript | 198 | 34 | 33 | 17 |
 | Sh | 156 | 23 | 46 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2021.12.17` (2021-12-16)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-11-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 141,676 · **Forks**: 10,678 · **Open issues**: 26,831 · **Contributors**: 797
+- **Stars**: 141,685 · **Forks**: 10,675 · **Open issues**: 26,830 · **Contributors**: 797
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 1652 · **Open PRs**: 496 · **Closed issues**: 23213 · **Open issues**: 3618 · **Commits**: 18983
+- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 496 · **Closed issues**: 23212 · **Open issues**: 3618 · **Commits**: 18984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 3 | 4 | 2 | 0 | 7 |
-| last60d | 2026-09-29 | 0 | 4 | 4 | 4 | 2 | 7 |
-| 90d | 2026-08-30 | 0 | 4 | 5 | 7 | 2 | 7 |
-| last180d | 2026-06-01 | 0 | 5 | 11 | 10 | 7 | 7 |
-| 360d | 2025-12-03 | 0 | 6 | 19 | 28 | 12 | 7 |
-| last720d | 2024-12-08 | 0 | 14 | 32 | 187 | 31 | 122 |
+| 30d | 2026-10-30 | 0 | 3 | 4 | 2 | 0 | 1 |
+| last60d | 2026-09-30 | 0 | 5 | 4 | 4 | 2 | 8 |
+| 90d | 2026-08-31 | 0 | 5 | 5 | 6 | 2 | 8 |
+| last180d | 2026-06-02 | 0 | 6 | 11 | 10 | 6 | 8 |
+| 360d | 2025-12-04 | 0 | 7 | 19 | 28 | 12 | 8 |
+| last720d | 2024-12-09 | 0 | 15 | 32 | 187 | 31 | 123 |
 
 ## Release assets
 
@@ -80,14 +80,6 @@ Lowest-scoring checks:
 | [youtube-dl.exe.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.exe.sig) | 566 B | `other` |
 | [youtube-dl.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.sig) | 566 B | `other` |
 
-## Distribution status
-
-Reported by **109** distros on [repology.org](https://repology.org/project/youtube-dl). **61** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Fedora rawhide | `2025.05.04.gita084c80` | ignored |
-
 ## Improve this data
 
 Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `youtube-dl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +89,4 @@ Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:19:21Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:10:50Z._
