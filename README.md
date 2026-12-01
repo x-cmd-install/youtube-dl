@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 141,696 · **Forks**: 10,677 · **Open issues**: 26,830 · **Contributors**: 797
+- **Stars**: 141,714 · **Forks**: 10,677 · **Open issues**: 26,831 · **Contributors**: 797
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 496 · **Closed issues**: 23212 · **Open issues**: 3618 · **Commits**: 18984
+- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 495 · **Closed issues**: 23214 · **Open issues**: 3617 · **Commits**: 18984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 4 | 2 | 0 | 1 |
-| last60d | 2026-10-01 | 0 | 5 | 4 | 4 | 2 | 8 |
-| 90d | 2026-09-01 | 0 | 5 | 5 | 6 | 2 | 8 |
-| last180d | 2026-06-03 | 0 | 6 | 11 | 10 | 6 | 8 |
-| 360d | 2025-12-05 | 0 | 7 | 19 | 27 | 12 | 8 |
-| last720d | 2024-12-10 | 0 | 15 | 31 | 186 | 31 | 123 |
+| 30d | 2026-11-01 | 0 | 3 | 4 | 2 | 0 | 1 |
+| last60d | 2026-10-02 | 0 | 5 | 4 | 5 | 2 | 8 |
+| 90d | 2026-09-02 | 0 | 5 | 5 | 7 | 2 | 8 |
+| last180d | 2026-06-04 | 0 | 6 | 11 | 11 | 6 | 8 |
+| 360d | 2025-12-06 | 0 | 7 | 19 | 27 | 12 | 8 |
+| last720d | 2024-12-11 | 0 | 15 | 31 | 186 | 31 | 123 |
 
 ## Release assets
 
@@ -80,14 +80,6 @@ Lowest-scoring checks:
 | [youtube-dl.exe.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.exe.sig) | 566 B | `other` |
 | [youtube-dl.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.sig) | 566 B | `other` |
 
-## Distribution status
-
-Reported by **109** distros on [repology.org](https://repology.org/project/youtube-dl). **61** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Fedora rawhide | `2025.05.04.gita084c80` | ignored |
-
 ## Improve this data
 
 Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `youtube-dl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +89,4 @@ Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:51:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:15:23Z._
