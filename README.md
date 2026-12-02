@@ -26,13 +26,13 @@ Total: **146,350** lines of code across **929** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.1 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (4/10) — Found 4/9 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 141,714 · **Forks**: 10,677 · **Open issues**: 26,831 · **Contributors**: 797
+- **Stars**: 141,721 · **Forks**: 10,676 · **Open issues**: 26,831 · **Contributors**: 797
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 495 · **Closed issues**: 23214 · **Open issues**: 3617 · **Commits**: 18984
+- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 494 · **Closed issues**: 23238 · **Open issues**: 3593 · **Commits**: 18984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 3 | 4 | 2 | 0 | 1 |
-| last60d | 2026-10-02 | 0 | 5 | 4 | 5 | 2 | 8 |
-| 90d | 2026-09-02 | 0 | 5 | 5 | 7 | 2 | 8 |
-| last180d | 2026-06-04 | 0 | 6 | 11 | 11 | 6 | 8 |
-| 360d | 2025-12-06 | 0 | 7 | 19 | 27 | 12 | 8 |
-| last720d | 2024-12-11 | 0 | 15 | 31 | 186 | 31 | 123 |
+| 30d | 2026-11-02 | 0 | 3 | 4 | 2 | 0 | 1 |
+| last60d | 2026-10-03 | 0 | 5 | 4 | 5 | 2 | 8 |
+| 90d | 2026-09-03 | 0 | 5 | 5 | 7 | 2 | 8 |
+| last180d | 2026-06-05 | 0 | 6 | 11 | 11 | 6 | 8 |
+| 360d | 2025-12-07 | 0 | 7 | 19 | 27 | 12 | 8 |
+| last720d | 2024-12-12 | 0 | 15 | 31 | 185 | 31 | 123 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:15:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:08:27Z._
