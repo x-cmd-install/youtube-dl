@@ -63,85 +63,6 @@
     - maxcrees@me.com
   licenses:
     - Unlicense AND Public-Domain
-- repo: alpine_3_17
-  subrepo: community
-  srcname: youtube-dl
-  binname: youtube-dl-fish-completion
-  visiblename: youtube-dl-fish-completion
-  version: 2021.12.17
-  origversion: 2021.12.17-r0
-  status: newest
-  summary: Fish completions for youtube-dl
-  maintainers:
-    - timo.teras@iki.fi
-  licenses:
-    - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: youtube-dl
-  binname: youtube-dl-doc
-  visiblename: youtube-dl-doc
-  version: 2021.12.17
-  origversion: 2021.12.17-r0
-  status: newest
-  summary: Command-line program to download videos from YouTube (documentation)
-  maintainers:
-    - timo.teras@iki.fi
-  licenses:
-    - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: youtube-dl
-  binname: youtube-dl-bash-completion
-  visiblename: youtube-dl-bash-completion
-  version: 2021.12.17
-  origversion: 2021.12.17-r0
-  status: newest
-  summary: Bash completions for youtube-dl
-  maintainers:
-    - timo.teras@iki.fi
-  licenses:
-    - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: youtube-dl
-  binname: youtube-dl
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: 2021.12.17-r0
-  status: newest
-  summary: Command-line program to download videos from YouTube
-  maintainers:
-    - timo.teras@iki.fi
-  licenses:
-    - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: youtube-dl
-  binname: youtube-dl-zsh-completion
-  visiblename: youtube-dl-zsh-completion
-  version: 2021.12.17
-  origversion: 2021.12.17-r0
-  status: newest
-  summary: Zsh completions for youtube-dl
-  maintainers:
-    - timo.teras@iki.fi
-  licenses:
-    - Unlicense
-- repo: nix_stable_24_11
-  srcname: python312Packages.youtube-dl-light
-  visiblename: python3.12-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-  categories:
-    - python312Packages
 - repo: alt_p11
   srcname: youtube-dl
   binnames:
@@ -159,18 +80,6 @@
     - Public domain
   categories:
     - Networking/File transfer
-- repo: pkgsrc_2026_2
-  srcname: net/youtube-dl
-  binname: youtube-dl
-  visiblename: net/youtube-dl
-  version: "20211217"
-  origversion: 20211217nb6
-  status: incorrect
-  summary: Download videos from youtube.com
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - net
 - repo: altsisyphus
   srcname: youtube-dl
   binnames:
@@ -376,28 +285,14 @@
     - fallback-mnt-exherbo@repology
   categories:
     - net-misc
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: youtube-dl
   binnames:
     - youtube-dl
   visiblename: youtube-dl
   version: 2023.08.04.git86e3cf5
-  origversion: 2023.08.04.git86e3cf5-1.20230815git86e3cf5.fc39
-  status: ignored
-  summary: A small command-line program to download online videos
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: youtube-dl
-  binnames:
-    - youtube-dl
-  visiblename: youtube-dl
-  version: 2024.08.06.gitc509896
-  origversion: 2024.08.06.gitc509896-1.fc39
+  origversion: 2023.08.04.git86e3cf5-2.20230815git86e3cf5.fc40
   status: ignored
   summary: A small command-line program to download online videos
   licenses:
@@ -418,14 +313,14 @@
     - Unlicense
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: release
+- repo: fedora_41
+  subrepo: updates
   srcname: youtube-dl
   binnames:
     - youtube-dl
   visiblename: youtube-dl
-  version: 2023.08.04.git86e3cf5
-  origversion: 2023.08.04.git86e3cf5-2.20230815git86e3cf5.fc40
+  version: 2025.05.04.gita084c80
+  origversion: 2025.05.04.gita084c80-1.fc41
   status: ignored
   summary: A small command-line program to download online videos
   licenses:
@@ -446,33 +341,19 @@
     - Unlicense
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: updates
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: youtube-dl
   binnames:
     - youtube-dl
   visiblename: youtube-dl
-  version: 2025.05.04.gita084c80
-  origversion: 2025.05.04.gita084c80-1.fc41
-  status: ignored
-  summary: A small command-line program to download online videos
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
-- repo: nix_stable_25_05
-  srcname: python312Packages.youtube-dl
-  visiblename: python3.12-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
+  version: 2021.06.06
+  origversion: 2021.06.06-1
+  status: outdated
   maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
+    - tille@debian.org
   categories:
-    - python312Packages
+    - web
 - repo: fedora_42
   subrepo: updates
   srcname: youtube-dl
@@ -605,19 +486,6 @@
     - Public Domain
   categories:
     - Video/Players
-- repo: nix_stable_25_05
-  srcname: python312Packages.youtube-dl-light
-  visiblename: python3.12-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-  categories:
-    - python312Packages
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: youtube-dl
@@ -660,39 +528,29 @@
   categories:
     - web
 - repo: nix_stable_24_05
-  srcname: python311Packages.youtube-dl
-  visiblename: python3.11-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-  categories:
-    - python311Packages
-- repo: nix_stable_24_05
-  srcname: python311Packages.youtube-dl-light
-  visiblename: python3.11-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-  categories:
-    - python311Packages
-- repo: pld
   srcname: youtube-dl
   visiblename: youtube-dl
-  version: "20211217"
-  origversion: 20211217-6
-  status: incorrect
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+- repo: nix_stable_24_05
+  srcname: youtube-dl-light
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
 - repo: nix_stable_24_05
   srcname: python312Packages.youtube-dl
   visiblename: python3.12-youtube-dl
@@ -722,6 +580,75 @@
   categories:
     - python312Packages
 - repo: nix_stable_24_05
+  srcname: python311Packages.youtube-dl
+  visiblename: python3.11-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python311Packages
+- repo: nix_stable_24_05
+  srcname: python311Packages.youtube-dl-light
+  visiblename: python3.11-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python311Packages
+- repo: nix_stable_26_05
+  srcname: python314Packages.youtube-dl-light
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Unlicense
+  categories:
+    - python314Packages
+- repo: nix_stable_24_11
+  srcname: python312Packages.youtube-dl
+  visiblename: python3.12-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python312Packages
+- repo: nix_stable_24_11
+  srcname: python312Packages.youtube-dl-light
+  visiblename: python3.12-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - mathijs@bluescreen303.nl
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python312Packages
+- repo: nix_stable_24_11
   srcname: youtube-dl
   visiblename: youtube-dl
   version: 2021.12.17
@@ -733,7 +660,7 @@
     - fpletz@fnordicwalking.de
   licenses:
     - Public Domain
-- repo: nix_stable_24_05
+- repo: nix_stable_24_11
   srcname: youtube-dl-light
   visiblename: youtube-dl
   version: 2021.12.17
@@ -773,66 +700,6 @@
     - Public Domain
   categories:
     - python311Packages
-- repo: nix_stable_24_11
-  srcname: youtube-dl
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-- repo: nix_stable_24_11
-  srcname: youtube-dl-light
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-- repo: nix_stable_24_11
-  srcname: python312Packages.youtube-dl
-  visiblename: python3.12-youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - mathijs@bluescreen303.nl
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-  categories:
-    - python312Packages
-- repo: nix_stable_25_05
-  srcname: youtube-dl
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
-- repo: nix_stable_25_05
-  srcname: youtube-dl-light
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Public Domain
 - repo: nix_stable_25_05
   srcname: python313Packages.youtube-dl
   visiblename: python3.13-youtube-dl
@@ -859,6 +726,54 @@
     - Public Domain
   categories:
     - python313Packages
+- repo: nix_stable_25_05
+  srcname: youtube-dl
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+- repo: nix_stable_25_05
+  srcname: youtube-dl-light
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+- repo: nix_stable_25_05
+  srcname: python312Packages.youtube-dl
+  visiblename: python3.12-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python312Packages
+- repo: nix_stable_25_05
+  srcname: python312Packages.youtube-dl-light
+  visiblename: python3.12-youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Public Domain
+  categories:
+    - python312Packages
 - repo: nix_stable_25_11
   srcname: python313Packages.youtube-dl
   visiblename: python3.13-youtube-dl
@@ -947,41 +862,6 @@
   categories:
     - python314Packages
 - repo: nix_stable_26_05
-  srcname: python314Packages.youtube-dl-light
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Unlicense
-  categories:
-    - python314Packages
-- repo: nix_stable_26_05
-  srcname: youtube-dl
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Unlicense
-- repo: nix_stable_26_05
-  srcname: youtube-dl-light
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  summary: Command-line tool to download videos from YouTube.com and other sites
-  maintainers:
-    - fpletz@fnordicwalking.de
-  licenses:
-    - Unlicense
-- repo: nix_stable_26_05
   srcname: python313Packages.youtube-dl
   visiblename: youtube-dl
   version: 2021.12.17
@@ -1007,6 +887,28 @@
     - Unlicense
   categories:
     - python313Packages
+- repo: nix_stable_26_05
+  srcname: youtube-dl
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Unlicense
+- repo: nix_stable_26_05
+  srcname: youtube-dl-light
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Command-line tool to download videos from YouTube.com and other sites
+  maintainers:
+    - fpletz@fnordicwalking.de
+  licenses:
+    - Unlicense
 - repo: openbsd
   srcname: www/youtube-dl
   binname: youtube-dl
@@ -1094,6 +996,15 @@
     - Public Domain and GPLv2+
   categories:
     - Video
+- repo: scoop
+  subrepo: main
+  binname: youtube-dl
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  licenses:
+    - Unlicense
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: python-youtube-dl
@@ -1201,19 +1112,24 @@
     - GPLv3
   categories:
     - app:console
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: youtube-dl
-  binnames:
-    - youtube-dl
-  visiblename: youtube-dl
-  version: 2021.06.06
-  origversion: 2021.06.06-1
-  status: outdated
+- repo: pkgsrc_2026_2
+  srcname: net/youtube-dl
+  binname: youtube-dl
+  visiblename: net/youtube-dl
+  version: "20211217"
+  origversion: 20211217nb6
+  status: incorrect
+  summary: Download videos from youtube.com
   maintainers:
-    - tille@debian.org
+    - leot@netbsd.org
   categories:
-    - web
+    - net
+- repo: pld
+  srcname: youtube-dl
+  visiblename: youtube-dl
+  version: "20211217"
+  origversion: 20211217-6
+  status: incorrect
 - repo: pypi
   srcname: youtube_dl
   binname: youtube_dl
@@ -1266,15 +1182,6 @@
     - dilinger@debian.org
   categories:
     - web
-- repo: scoop
-  subrepo: main
-  binname: youtube-dl
-  visiblename: youtube-dl
-  version: 2021.12.17
-  origversion: null
-  status: newest
-  licenses:
-    - Unlicense
 - repo: slackbuilds
   srcname: network/youtube-dl
   visiblename: network/youtube-dl
@@ -1285,6 +1192,34 @@
     - dslackw@gmail.com
   categories:
     - network
+- repo: slitaz_i486
+  srcname: youtube-dl
+  binname: youtube-dl
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Downloads videos from various streaming websites.
+  maintainers:
+    - gokhlayeh@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
+- repo: slitaz_x86_64
+  srcname: youtube-dl
+  binname: youtube-dl
+  visiblename: youtube-dl
+  version: 2021.12.17
+  origversion: null
+  status: newest
+  summary: Downloads videos from various streaming websites.
+  maintainers:
+    - gokhlayeh@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
 - repo: spack
   srcname: py-youtube-dl
   visiblename: py-youtube-dl
