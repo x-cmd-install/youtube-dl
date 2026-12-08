@@ -48,22 +48,22 @@ x install youtube-dl
 
 ## 流行度
 
-- **Star**: 141,732 · **Fork**: 10,674 · **开放 issue**: 26,831 · **贡献者**: 797
+- **Star**: 141,741 · **Fork**: 10,679 · **开放 issue**: 26,831 · **贡献者**: 797
 
 ## 累计统计
 
-- **发布数**: 341 · **已合并 PR**: 1653 · **开放 PR**: 494 · **已关闭 issue**: 23238 · **开放 issue**: 3593 · **提交数**: 18984
+- **发布数**: 341 · **已合并 PR**: 1653 · **开放 PR**: 496 · **已关闭 issue**: 23238 · **开放 issue**: 3593 · **提交数**: 18984
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 4 | 2 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 5 | 4 | 5 | 1 | 8 |
-| 90d | 2026-09-07 | 0 | 5 | 5 | 7 | 2 | 8 |
-| last180d | 2026-06-09 | 0 | 6 | 10 | 11 | 6 | 8 |
-| 360d | 2025-12-11 | 0 | 7 | 19 | 27 | 12 | 8 |
-| last720d | 2024-12-16 | 0 | 15 | 30 | 184 | 31 | 123 |
+| 30d | 2026-11-08 | 0 | 1 | 6 | 2 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 5 | 6 | 5 | 1 | 8 |
+| 90d | 2026-09-09 | 0 | 5 | 7 | 7 | 2 | 8 |
+| last180d | 2026-06-11 | 0 | 6 | 12 | 11 | 6 | 8 |
+| 360d | 2025-12-13 | 0 | 7 | 21 | 27 | 12 | 8 |
+| last720d | 2024-12-18 | 0 | 15 | 32 | 181 | 30 | 109 |
 
 ## Release 资产
 
@@ -80,6 +80,14 @@ x install youtube-dl
 | [youtube-dl.exe.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.exe.sig) | 566 B | `other` |
 | [youtube-dl.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.sig) | 566 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/youtube-dl) 上共有 **104** 个发行版报告此项目。**58** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Fedora rawhide | `2025.05.04.gita084c80` | ignored |
+
 ## 改进这些数据
 
 youtube-dl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `youtube-dl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +97,4 @@ youtube-dl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:09:19Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:26:01Z._
