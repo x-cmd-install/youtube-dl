@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 141,747 · **Forks**: 10,676 · **Open issues**: 26,831 · **Contributors**: 797
+- **Stars**: 141,747 · **Forks**: 10,675 · **Open issues**: 26,832 · **Contributors**: 797
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 496 · **Closed issues**: 23238 · **Open issues**: 3593 · **Commits**: 18984
+- **Releases**: 341 · **Merged PRs**: 1653 · **Open PRs**: 496 · **Closed issues**: 23238 · **Open issues**: 3594 · **Commits**: 18984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 5 | 2 | 0 | 1 |
-| last60d | 2026-10-11 | 0 | 5 | 6 | 5 | 1 | 8 |
-| 90d | 2026-09-11 | 0 | 5 | 7 | 7 | 2 | 8 |
-| last180d | 2026-06-13 | 0 | 6 | 11 | 11 | 5 | 8 |
-| 360d | 2025-12-15 | 0 | 6 | 21 | 27 | 12 | 8 |
-| last720d | 2024-12-20 | 0 | 15 | 31 | 180 | 30 | 109 |
+| 30d | 2026-11-11 | 0 | 1 | 5 | 2 | 1 | 1 |
+| last60d | 2026-10-12 | 0 | 5 | 6 | 5 | 2 | 8 |
+| 90d | 2026-09-12 | 0 | 5 | 7 | 7 | 3 | 8 |
+| last180d | 2026-06-14 | 0 | 6 | 11 | 11 | 6 | 8 |
+| 360d | 2025-12-16 | 0 | 6 | 21 | 27 | 13 | 8 |
+| last720d | 2024-12-21 | 0 | 15 | 31 | 180 | 30 | 109 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for youtube-dl lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:03:48Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:02:10Z._
