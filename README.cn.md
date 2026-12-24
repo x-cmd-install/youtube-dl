@@ -48,7 +48,7 @@ x install youtube-dl
 
 ## 流行度
 
-- **Star**: 141,834 · **Fork**: 10,683 · **开放 issue**: 26,831 · **贡献者**: 796
+- **Star**: 141,845 · **Fork**: 10,679 · **开放 issue**: 26,831 · **贡献者**: 796
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install youtube-dl
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 8 | 3 | 0 | 1 |
-| last60d | 2026-10-24 | 0 | 5 | 11 | 4 | 0 | 8 |
-| 90d | 2026-09-24 | 0 | 5 | 11 | 8 | 2 | 8 |
-| last180d | 2026-06-26 | 0 | 6 | 14 | 10 | 3 | 8 |
-| 360d | 2025-12-28 | 0 | 6 | 26 | 28 | 12 | 8 |
-| last720d | 2025-01-02 | 0 | 15 | 36 | 172 | 26 | 108 |
+| 30d | 2026-11-24 | 0 | 1 | 8 | 2 | 0 | 1 |
+| last60d | 2026-10-25 | 0 | 5 | 11 | 4 | 0 | 8 |
+| 90d | 2026-09-25 | 0 | 5 | 11 | 8 | 2 | 8 |
+| last180d | 2026-06-27 | 0 | 6 | 14 | 10 | 3 | 8 |
+| 360d | 2025-12-29 | 0 | 6 | 26 | 28 | 12 | 8 |
+| last720d | 2025-01-03 | 0 | 15 | 36 | 172 | 26 | 108 |
 
 ## Release 资产
 
@@ -80,14 +80,6 @@ x install youtube-dl
 | [youtube-dl.exe.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.exe.sig) | 566 B | `other` |
 | [youtube-dl.sig](https://github.com/ytdl-org/youtube-dl/releases/download/2021.12.17/youtube-dl.sig) | 566 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/youtube-dl) 上共有 **103** 个发行版报告此项目。**57** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Fedora rawhide | `2025.05.04.gita084c80` | ignored |
-
 ## 改进这些数据
 
 youtube-dl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `youtube-dl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +89,4 @@ youtube-dl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:46:10Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:00:38Z._
